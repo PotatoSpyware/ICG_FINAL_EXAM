@@ -19,6 +19,7 @@ public class PlayerController : MonoBehaviour
         if (Input.GetKey(KeyCode.W))
         {
             dir.y += 1;
+            Debug.Log("Why");
         }
         if (Input.GetKey(KeyCode.S))
         {
